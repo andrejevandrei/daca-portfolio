@@ -30,6 +30,5 @@ UrbanStyle'i 2024. aasta müüki iseloomustab selge hooajalisus ja suur sõltuvu
 ## Struktuur
 - `N04_Roll_B_Grupitöö.sql` – SQL-päringud
 - `N04_Roll_B_Results.md` – Müügistatistika koondtabel ja peamised leiud tegevjuhile
-
 ## AI kasutamise reflektsioon
 Kasutasin tehisintellekti (ChatGPT), et ehitada loetavaid CTE-struktuure ning arvutada ja kontrollida kuiste müügikõikumiste protsentuaalseid muutusi (`LAG()` aknafunktsiooniga).
