@@ -21,3 +21,8 @@ Veebipoe ja füsilise poe keskmine ostutšekk on peaaegu võrdne. Kõige tähtsa
 - **Turunduse suund**: Jagada kampaaniate ja pakkumiste infot kõigile sõltumata asukohast.
 
 ## Struktuur
+- `N03_Roll_D_Grupitöö.sql` – SQL päringud andmete analüüsiks
+- `N03_Roll_D_Results.md` – Päringu tulemuste väljavõte
+
+##  AI kasutamise reflektsioon
+Kasutasin AI-d (ChatGPT), et välja selgitada mitu kanalit mitu klienti kasutavad
