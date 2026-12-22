@@ -1,30 +1,35 @@
-# DACA Nädal 4: SQL Agregeerimine ja Äriandmete Koondamine (UrbanStyle.ltd)
+# DACA Nädal 4: Müügi Koondandmed ja Trendid (Roll B)
 
 ## Eesmärk
-Teostada müügi- ja kliendiandmete süvitsi agregeerimine (kasutades `GROUP BY`, `HAVING`, `CTE` ja aknafunktsioone / `window functions`), et vastata tegevjuhi Kristi Tamme, turundusjuhi Anna Metsa ja operatsioonijuhi Liis Koppeli võtmeküsimustele ning valmistada ette andmed investorite koosolekuks.
+Koostada tegevjuht Kristi Tammele põhjalik müügistatistika raport 2024. aasta andmete põhjal, agregeerides müügi- ja tootetabelite (`sales` ja `products`) andmeid kuude ning tootekategooriate lõikes. Analüüsi eesmärk on kaardistada müügimahu ja käibe kuised trendid, tuvastada edukaimad kategooriad ning filtreerida välja madalama sooritusega perioodid ja tooted (`GROUP BY`, `HAVING` ja `CTE` päringute abil).
 
 ## Probleemid
-- Müügi- ja kliendiandmed on tehingupõhisel kujul; puudus koondvaade müügitrendidest, keskmisest ostukorvist (AOV) ja kliendisegmentidest.
-- Juhtkond vajab ülevaadet käibe ja müügimahtude muutusest kuude ja kaupluste lõikes, et tuvastada kasvu- ja langusperioode.
-- Varude juhtimisel ja laoseisude kontrollimisel ilmnesid lahknevused arvutusliku ja tegeliku laoseisu vahel.
+- Algsetest tehingukirjetest puudus koondülevaade 2024. aasta müügimahtude ja käibe kuistest muutustest ning tehingute arvu igakuisest dünaamikast.
+- Tegevjuhil puudus täpne pilt sellest, kas ja millised tootekategooriad käibelt või müügiarvult domineerivad.
+- Ilma CTE-sid ja aknafunktsioone kasutamata oli keeruline mõõta kuiseid kasvuprotsente ja tuvastada suuremaid müügikõikumisi.
 
 ## Tulemused
-- **Müügitrendid ja AOV**: Arvutati igakuine kogukäive ning keskmine ostukorvi väärtus (AOV), võrreldes kuupõhist kasvu `LAG()` funktsiooniga.
-- **Kliendisegmentatsioon**: Kliendid jaotati tehingute arvu ja käibe alusel segmentidesse (Suurkliendid, Aktiivsed, Tavapärased) ning arvutati iga segmendi osakaal kogukäibest.
-- **Asukohtade ja toodete võrdlus**: Tuvastati iga tootekategooria TOP 3 enimmüüdud tooted `ROW_NUMBER() OVER (PARTITION BY ...)` abil ning analüüsiti kaupluste ja e-poe tulemuslikkust.
+- **Müügitipud ja kasv**: 2024. aasta suurima müügituluga (170 623 €) ja tehingute arvuga (550) kuu oli detsember. Kasv võrreldes novembriga oli vastavalt +54,3% (tulu) ja +40,3% (tehingud).
+- **Kategooriate analüüs**: Kolm kallimat tootekategooriat tekitavad suurimat käivet, kusjuures meeste riided on kõige populaarsemad. Müügiarvude lõikes on kategooriad tasakaalus – ükski kategooria ei domineeri ega jää märgatavalt maha.
+- **Hooajalisus ja kuised muudatused**: 2024. aastal joonistus välja tugev hooajalisus – suvel on müügid kõrgemad, ülejäänud kuude keskmised on võrreldavad. Suuremad muutused (>10%) toimusid aastaaegade alguses ja oktoobris:
+  - **Märts**: +21,5%
+  - **Juuni**: +23,7%
+  - **September**: -24,6%
+  - **Oktoober**: +16,8%
+  - **November**: -13,4%
+  - **Detsember**: +54,3%
 
 ## Peamine leid
-Väike osa kliendibaasist (kõrge väärtusega Suurkliendid) genereerab proportsionaalselt suurima osa kogukäibest ning keskmise ostukorvi väärtuse (AOV) kasvatamine mõjutab kogutulu rohkem kui pelgalt tehingute arvu suurendamine.
+UrbanStyle'i 2024. aasta müüki iseloomustab selge hooajalisus ja suur sõltuvus aastaaegade vahetumisest ning aastalõpu müügibuumist (detsembri hüpe +54,3%), kusjuures tootekategooriate müügiarvud on stabiilselt tasakaalus.
 
 ## Soovitus
-- **Fookus suurklientide hoidmisele**: Arendada välja personaalsed pakkumised ja lojaalsusstiimulid kõrge väärtusega kliendisegmendile.
-- **Ostukorvi väärtuse kasvatamine (AOV)**: Suunata turundustegevused lisamüügile (upselling/cross-selling) e-poes ja kauplustes, et hoida keskmise ostukorvi kasvutrendi.
-- **Laoseisude valideerimine**: Rakendada `HAVING`-filtriga SQL-päringuid iganädalaseks laovarude ja müügikirjete automaatseks lahknevuskontrolliks.
+- **Aastalõpu ja suveperioodi varude planeerimine**: Tagada piisav laoseis ja teenindusvõimekus juunis ning eriti novembris-detsembris, et maksimeerida tipphooaja käivet.
+- **Sügisese languse leevendamine**: Tööta välja erikampaaniad septembrikuise müügilanguse (-24,6%) tasandamiseks enne oktoobri ja aastalõpu tõusu.
+- **Võtmekategooriate ristmüük**: Kasutada populaarseima kategooria (meeste riided) ja kolme kallima kategooria stabiilset nõudlust lisamüügi (*cross-selling*) edendamiseks.
 
 ## Struktuur
-- `README.md` – Nädal 4 analüüsi dokumentatsioon, peamised leiud ja soovitused juhtkonnale.
-- `N04_Aggregation_Queries.sql` – SQL-päringud (GROUP BY, CTE, window functions) trendide ja segmentide analüüsiks.
-- `N04_Results_Summary.md` – Päringute tulemuste ja KPI-de kokkuvõtlik väljavõte.
+- `N04_Roll_B_Grupitöö.sql` – SQL-päringud
+- `N04_Roll_B_Results.md` – Müügistatistika koondtabel ja peamised leiud tegevjuhile
 
 ## AI kasutamise reflektsioon
-Kasutasin tehisintellekti (ChatGPT), et ehitada loetavaid CTE-struktuure ning verifitseerida aknafunktsioonide (`LAG`, `ROW_NUMBER`) süntaksit keerulisemate koondpäringute tegemisel.
+Kasutasin tehisintellekti (ChatGPT), et ehitada loetavaid CTE-struktuure ning arvutada ja kontrollida kuiste müügikõikumiste protsentuaalseid muutusi (`LAG()` aknafunktsiooniga).
