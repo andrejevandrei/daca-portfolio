@@ -89,7 +89,7 @@
       date_trunc ('month', sale_date) as "Kuu",
       sum(total_price) as "Käive"
     from sales
-    where sale_date >= '2024-01-01'
+    where sale_date >= '2023-12-01'
       and sale_date < '2025-01-01'
     group by date_trunc ('month', sale_date)
     )
@@ -109,7 +109,7 @@
       date_trunc ('month', sale_date) as "Kuu",
       sum(total_price) as "Käive"
     from sales
-    where sale_date >= '2024-01-01'
+    where sale_date >= '2023-12-01'
       and sale_date < '2025-01-01'
     group by date_trunc ('month', sale_date)
     )
