@@ -37,10 +37,10 @@ daca-portfolio/
 ├── Week-XX-Activity/                    ← Iganädalane töö
 │   ├── NXX_Roll_X_Grupitöö.sql          ← SQL päringud
 │   ├── NXX_Roll_X_README.md             ← Kokkuvõte ülevaade, järelduste ja soovitustega
-│   └── NXX_Roll_X_Results.md            ← SQL päringute tulemused
+│   └── NXX_Roll_X_Results.aa            ← Tulemused
 │
 ├── Week-XY-Activity/
 │   ├── NXY_Roll_Y_Grupitöö.sql
 │   ├── NXY_Roll_Y_README.md
-│   └── NXY_Roll_Y_Results.md
+│   └── NXY_Roll_Y_Results.aa
 └── ...
