@@ -11,7 +11,7 @@
 ## Tulemused
 - **Müügikanalite jaotus**: Füüsilised kauplused annavad 65% käibest, kuid enamik kliente kasutab mitut kanalit ja külastab mitut kauplust.
 - **Linnade ja kategooriate ristanalüüs**: Tootekategooriate lõikes ei ole kanalite vahel märkimisväärseid erinevusi.
-- **Kanalipõhised eripärad**: Tallinn on selgelt kõige tugevam müügipiirkond, kuid Pärnus on keskmine kulutus kliendi kohta suurem.
+- **Kanalipõhised eripärad**: Tallinn ja e-pood on selgelt kõige tugevamad müügikanalid.
 
 ## Peamine leid
 E-poe ja füüsilise kaupluse keskmine ostukorv on peaaegu võrdne. Kõige suurem mõju müügile on külastuste sagedusel. Enamik kliente kasutab aktiivselt mõlemat müügikanalit ning paljud külastavad ka mitut kauplust.
