@@ -3,7 +3,7 @@
 
 --Samm 1  2024. aasta iga kuu kohta: tellimuste arv, kogukäive, keskmine tellimusväärtus
   --Tabeli struktuur
-  select * from sales limit 1;
+  select * from sales limit 10;
 
   --Tabelid (sorteerimisvalikut võib muuta)
   select
@@ -47,7 +47,7 @@
     where
       sale_date >= '2024-01-01'
       and sale_date < '2025-01-01'
-    group by date_trunc ('month', sale_date)
+    group by "Kuu"
     order by "Kogukäive" desc
   ;
   
@@ -72,11 +72,14 @@
   select
     p.category as "Kategooria",
     count (distinct p.product_id) as "Toodete arv",
-    round(sum (s.total_price), 0) as "Kogumüük",
+    count (distinct s.sale_id) as "Müügid",
+    sum (s.quantity) as "Müüdud ühikud",
+    round (sum (s.total_price), 0) as "Kogumüük",
     round (sum(s.total_price) / sum(s.quantity), 2) as "Keskmine toodehind"
     from sales s
     join products p on p.product_id = s.product_id
-    group by p.category
+    where sale_date >= '2024-01-01'
+      and sale_date < '2025-01-01'group by p.category
     order by p.category
   ;
 
@@ -113,9 +116,9 @@
     select
     "Kuu",
     "Käive",
-    lag("Käive") over (order by "Kuu") as "Eelmine kuu",
-    "Käive" - lag("Käive") over (order by "Kuu") as "Muutus",
-    round(("Käive" - lag("Käive") over (order by "Kuu")) * 100/ (lag("Käive") over (order by "Kuu")),2) as "Muutuse %"
+    lag("Käive") over (order by "Kuu") as "Eelmise kuu käive",
+    "Käive" - lag("Käive") over (order by "Kuu") as "Käibe muutus",
+    round(("Käive" - lag("Käive") over (order by "Kuu")) * 100/ (lag("Käive") over (order by "Kuu")),2) as "Käibe muutuse %"
     from kuu_myyk
     order by "Kuu"
   ;
