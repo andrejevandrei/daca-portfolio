@@ -10,7 +10,7 @@ Koostada tegevjuht Kristi Tammele põhjalik müügistatistika raport 2024. aasta
 
 ## Tulemused
 - **Müügitipud ja kasv**: 2024. aasta suurima müügituluga (170 623 €) ja tehingute arvuga (550) kuu oli detsember. Kasv võrreldes novembriga oli vastavalt +54,3% (tulu) ja +40,3% (tehingud).
-- **Kategooriate analüüs**: Kolm kallimat tootekategooriat tekitavad suurimat käivet, kusjuures meeste riided on kõige populaarsemad. Müügiarvude lõikes on kategooriad tasakaalus – ükski kategooria ei domineeri ega jää märgatavalt maha.
+- **Kategooriate analüüs**: Saab eristada kolm kallimat tootekategooriat suurema käibega, kusjuures meeste riided on kõige populaarsemad. Müükide arvude lõikes on kategooriad tasakaalus – ükski kategooria ei domineeri ega jää märgatavalt maha.
 - **Hooajalisus ja kuised muudatused**: 2024. aastal joonistus välja tugev hooajalisus – suvel on müügid kõrgemad, ülejäänud kuude keskmised on võrreldavad. Suuremad muutused (>10%) toimusid aastaaegade alguses ja oktoobris:
   - **Märts**: +21,5%
   - **Juuni**: +23,7%
