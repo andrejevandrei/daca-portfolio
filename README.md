@@ -32,15 +32,15 @@ daca-portfolio/
 ├── Week-00-Onboarding/                  ← Sisseelamine
 │   ├── N00_Grupitöö.sql                 ← SQL päringud
 │   ├── N00_README.md                    ← Kokkuvõte
-│   └── N00_Results.md                   ← SQL päringute tulemused
+│   └── N00_Tulemused.md                 ← SQL päringute tulemused
 │
 ├── Week-XX-Activity/                    ← Iganädalane töö
 │   ├── NXX_Roll_X_Grupitöö.sql          ← SQL päringud
 │   ├── NXX_Roll_X_README.md             ← Kokkuvõte ülevaade, järelduste ja soovitustega
-│   └── NXX_Roll_X_Results.aa            ← Tulemused
+│   └── NXX_Roll_X_Tulemused.aa          ← Tulemused
 │
 ├── Week-XY-Activity/
 │   ├── NXY_Roll_Y_Grupitöö.sql
 │   ├── NXY_Roll_Y_README.md
-│   └── NXY_Roll_Y_Results.aa
+│   └── NXY_Roll_Y_Tulemused.aa
 └── ...
