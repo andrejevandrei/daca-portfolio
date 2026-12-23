@@ -91,4 +91,18 @@ Tallinn ja e-pood domineerivad, Tartu ja Pärnu poodides on käive vastavalt kah
 | Tartu pood   | 521 603   | 1 797 | 1 119    | 290          | 415                      |
 | Pärnu pood   | 288 744   | 1 058 | 746      | 273          | 353                      |
 
-## Müügikanalite analüüs tooterühmade lõikes
+## Poodide külastused
+Enamik kliente käisid ühes poes, kuid kahe poe külastajate müügikäive on peaaegu 1,5 korra võrra kõrgem. Ühe poe külastajate arv on viie korra võrra kõrgem kui kõigi kolme poe külastajaid, kuid nad sooritasid peaaegu samapalju oste.
+| Füüsiliste kaupluste külastus | Klientide arv | Müügitulu | Ostud | Keskmine ost | Keskmine müük per klient |
+| ----------------------------- | ------------- | --------- | ----- | ------------ | ------------------------ |
+| 1                             | 1127          | 488025    | 1702  | 286.74       | 433.03                   |
+| 2                             | 926           | 754113    | 2690  | 280.34       | 814.38                   |
+| 3                             | 225           | 471854    | 1610  | 293.08       | 2097.13                  |
+
+Sarnane pilt jääb kui võtta e-poodi arvesse. Kliendid kasutavad meelega mitu kanalit ning turundusstrateegia peab võtma seda arvesse
+| Kanalite külastus | Klientide arv | Müügitulu | Ostud | Keskmine ost | Keskmine müük per klient |
+| ----------------- | ------------- | --------- | ----- | ------------ | ------------------------ |
+| 1                 | 726           | 317104    | 1092  | 290.39       | 436.78                   |
+| 2                 | 1008          | 894843    | 3133  | 285.62       | 887.74                   |
+| 3                 | 650           | 825189    | 2918  | 282.79       | 1269.52                  |
+| 4                 | 168           | 872042    | 2975  | 293.12       | 5190.73                  |
