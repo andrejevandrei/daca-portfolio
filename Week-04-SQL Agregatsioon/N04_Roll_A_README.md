@@ -24,7 +24,7 @@ UrbanStyle'i 2024. aasta müüki iseloomustab selge hooajalisus ja suur sõltuvu
 
 ## Soovitus
 - **Aastalõpu ja suveperioodi varude planeerimine**: Tagada piisav laoseis ja teenindusvõimekus juunis ning eriti novembris-detsembris, et maksimeerida tipphooaja käivet.
-- **Sügisese languse leevendamine**: Tööta välja erikampaaniad septembrikuise müügilanguse (-24,6%) tasandamiseks enne oktoobri ja aastalõpu tõusu.
+- **Sügisese languse leevendamine**: Tööta välja erikampaaniad märtsi- ja septembrikuise müügilanguse (-24,6%) tasandamiseks enne oktoobri ja aastalõpu tõusu.
 - **Võtmekategooriate ristmüük**: Kasutada populaarseima kategooria (meeste riided) ja kolme kallima kategooria stabiilset nõudlust lisamüügi (*cross-selling*) edendamiseks.
 
 ## Struktuur
