@@ -1,4 +1,4 @@
-# Results
+# Tulemused
 
 ## Tabeli struktuur
 *Tabelis on 9 veergu*
