@@ -133,7 +133,7 @@
 --Samm 6  Iga kanali müügijaotus
   select
     case
-      when store_location = 'Tallinn' then 'Tallinn pood'
+      when store_location = 'Tallinn' then 'Tallinna pood'
       when store_location = 'Tartu' then 'Tartu pood'
       when store_location = 'Pärnu' then 'Pärnu pood'
       else 'E-pood'
