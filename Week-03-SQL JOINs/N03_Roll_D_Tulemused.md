@@ -100,8 +100,8 @@ Keskmine ostusumma on mõlemas kanalis võrreldav, kuid füüsiliste kaupluste k
 Tallinna kauplused ja e-pood domineerivad müügitulus. Tartu ja Pärnu kaupluste käive on vastavalt ligikaudu kaks ja neli korda väiksem kui Tallinna kauplustel.
 
 | Kauplused    | Müügitulu | Ostud | Kliendid | Keskmine ost | Keskmine müük per klient |
-| :----------: | :-------: | :---: | :------: | :----------: | :----------------------: |
-| Tallinn pood | 1 092 083 | 3 801 | 1 789    | 287          | 551                      |
+| :-----------: | :-------: | :---: | :------: | :----------: | :----------------------: |
+| Tallinna pood | 1 092 083 | 3 801 | 1 789    | 287          | 551                      |
 | E-pood       | 1 006 748 | 3 462 | 1 706    | 291          | 533                      |
 | Tartu pood   | 521 603   | 1 797 | 1 119    | 290          | 415                      |
 | Pärnu pood   | 288 744   | 1 058 | 746      | 273          | 353                      |
