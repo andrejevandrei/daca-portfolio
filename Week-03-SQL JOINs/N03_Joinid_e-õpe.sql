@@ -5,7 +5,6 @@
   select * from customers limit 1;
   select * from products limit 1;
 
-
 --U0  Samm 6 Uued müügid (10018), külalisostud (988) ja linnad (12)
   select 
     (select count (*) from sales as muuke),
