@@ -30,7 +30,7 @@ Esiteks on kliente, kes ostavad palju ning kellele võiks suunata erikampaaniaid
 
 **Küsimus 2**: Ostuta kliendid linnade kaupa
 
-**Päring**:
+**Päring**: ainult linnad
   
     select
     c.city as linnad,
@@ -46,7 +46,7 @@ Esiteks on kliente, kes ostavad palju ning kellele võiks suunata erikampaaniaid
 | :-----: | :---------------: |
 | Tallinn | 231               |
 
-**Päring**:
+**Päring**: koos protsentidega
   
     select
     c.city as linnad,
@@ -71,7 +71,7 @@ Kindlasti tuleks keskenduda linnadele, kus on absoluutarvuna kõige rohkem ostut
 
 **Küsimus 3**: Müümata tooted kategooriate kaupa
 
-**Päring**:
+**Päring**: ainult tooted
   
     select
     p.product_name as tooted,
@@ -99,7 +99,7 @@ Kindlasti tuleks keskenduda linnadele, kus on absoluutarvuna kõige rohkem ostut
     group by p.category
     order by protsent desc, myymata_tooted desc
   
-**Tulemus (arv või esimene rida)**:
+**Tulemus (arv või esimene rida)**: koos protsentidega
 
 | kategooriad   | tooted | myymata_tooted | protsent |
 | :-----------: | :----: | :------------: | :------: |
