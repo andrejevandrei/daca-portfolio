@@ -23,6 +23,16 @@
     order by ostudeta_kliendid desc
   ;
 
+  select
+    c.city as linnad,
+    count (distinct c.customer_id) as kliendid,
+    count (distinct case when s.sale_id is null then c.customer_id end) as ostudeta_kliendid,
+    round ((count (distinct case when s.sale_id is null then c.customer_id end)) *100.0 / (count (distinct c.customer_id)) , 2) as protsent
+    from customers c left join sales s on c.customer_id = s.customer_id
+    group by c.city
+    order by protsent desc, ostudeta_kliendid desc
+  ;
+
 --Päring 3. Müümata tooted kategooriate kaupa
   select
     p.product_name as tooted,
@@ -35,9 +45,11 @@
   select
     p.category as kategooriad,
     count (distinct p.product_name) as tooted,
-    count (distinct case when s.sale_id is null then p.product_id end) as myymata_tooted
+    count (distinct case when s.sale_id is null then p.product_id end) as myymata_tooted,
+    round((count (distinct case when s.sale_id is null then p.product_id end)) * 100.0 / (count (distinct p.product_name)), 2) as protsent
     from products p left join sales s on p.product_id = s.product_id
     group by p.category
-    order by p.category
+    order by protsent desc, myymata_tooted desc 
+  ;
 
 --
