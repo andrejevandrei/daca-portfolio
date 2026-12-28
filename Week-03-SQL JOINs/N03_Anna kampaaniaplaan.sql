@@ -14,6 +14,7 @@
   ;
 
 --Päring 2. Ostuta kliendid linnade kaupa
+  --Ainult kliendid
   select
     c.city as linnad,
     count (distinct c.customer_id) as ostudeta_kliendid
@@ -23,6 +24,7 @@
     order by ostudeta_kliendid desc
   ;
 
+  --Protsentidega
   select
     c.city as linnad,
     count (distinct c.customer_id) as kliendid,
@@ -34,6 +36,7 @@
   ;
 
 --Päring 3. Müümata tooted kategooriate kaupa
+  --Tooted
   select
     p.product_name as tooted,
     p.category as kategooriad
@@ -42,6 +45,7 @@
     order by p.category, p.product_name
   ;
 
+  --Protsentidega
   select
     p.category as kategooriad,
     count (distinct p.product_name) as tooted,
