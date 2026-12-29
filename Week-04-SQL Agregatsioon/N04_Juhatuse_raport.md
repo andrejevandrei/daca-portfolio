@@ -1,5 +1,7 @@
 **Millised 5 linna on tipus?** Tallinn, Tartu, Pärnu (kõik kolm ka füüsiliste poodidega), Narva ja Viljandi
+
 **Kui suur on vahe esimese ja viienda linna käibe vahel?** 448 tuhat eurot ja 9,65 korda.
+
 **Millist arvu näitaksid Kristile esimesena ja miks?** Käibe mõttes saab eristada kolm gruppi - Tallinn (37.8% käibest), Tartu ja Pärnu (34.8%) ja ülejäänud (27.4%)
 
 | linn     | oste | kogukaive | keskmine_ost | koht | osakaal |
